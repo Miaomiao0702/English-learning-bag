@@ -1,0 +1,336 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>English Learning Bag</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #fffaf0;
+  color: #705744;
+  font-family: "Microsoft JhengHei", Arial, sans-serif;
+}
+main {
+  max-width: 850px;
+  margin: auto;
+  padding: 24px 18px;
+}
+header { text-align: center; margin-bottom: 28px; }
+h1 { font-size: 30px; margin-bottom: 8px; }
+h2 { font-size: 23px; }
+p { line-height: 1.7; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button {
+  font: inherit;
+  cursor: pointer;
+  color: inherit;
+}
+.home-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+.bag {
+  border-radius: 28px;
+  padding: 28px 18px;
+  text-align: center;
+}
+.weather { background: #f2e6cd; }
+.ice { background: #f9e0e7; }
+.cover { font-size: 78px; padding: 18px 0; }
+.enter {
+  display: block;
+  background: #fffaf5;
+  color: #705744;
+  border-radius: 30px;
+  padding: 14px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.word-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  gap: 12px;
+}
+.word {
+  background: white;
+  border: 2px solid #eee0cc;
+  border-radius: 18px;
+  min-height: 110px;
+  padding: 12px 5px;
+  font-size: 16px;
+  overflow-wrap: anywhere;
+}
+.word:active { background: #ffe8ad; }
+.emoji { display: block; font-size: 36px; margin-bottom: 8px; }
+.speaker { display: block; font-size: 13px; margin-top: 6px; }
+.back, .speed {
+  background: white;
+  border: 1px solid #ddcdb8;
+  border-radius: 20px;
+  padding: 10px 16px;
+}
+.back { text-decoration: none; color: inherit; }
+.speed.active { background: #ead5af; }
+.song {
+  display: block;
+  text-align: center;
+  padding: 18px;
+  border-radius: 20px;
+  background: #e5eddc;
+  color: #536a46;
+  text-decoration: none;
+  font-weight: bold;
+}
+#status {
+  text-align: center;
+  min-height: 24px;
+  margin-top: 18px;
+}
+footer {
+  text-align: center;
+  font-size: 12px;
+  margin-top: 40px;
+  color: #a18d77;
+}
+</style>
+</head>
+<body>
+<main>
+<div id="app"></div>
+<div id="status" aria-live="polite"></div>
+<footer>Designed by Miaomiao ♡</footer>
+</main>
+
+<script>
+let rate = 0.85;
+
+const weather = [
+  ["天氣 Weather", [
+    ["☀️", "Sunny"],
+    ["🌧️", "Raining"],
+    ["🍃", "Windy"],
+    ["☁️", "Cloudy"],
+    ["❄️", "Snowing"]
+  ]],
+  ["衣物與配件 Clothes & Accessories", [
+    ["👒", "Straw hat"],
+    ["🕶️", "Sunglasses"],
+    ["☂️", "Umbrella"],
+    ["🧥", "Raincoat"],
+    ["🥾", "Rain boots"],
+    ["🧥", "Jacket"],
+    ["👖", "Pants"],
+    ["🧶", "Sweater"],
+    ["🧣", "Scarf"],
+    ["🧤", "Mittens"],
+    ["🧢", "Beanie"],
+    ["👟", "Sneakers"],
+    ["🩴", "Slippers"]
+  ]],
+  ["句型 Sentences", [
+    ["💬", "How's the weather?"],
+    ["☀️", "It's sunny."],
+    ["🌧️", "It's raining."],
+    ["🍃", "It's windy."],
+    ["☁️", "It's cloudy."],
+    ["❄️", "It's snowing."],
+    ["☂️", "It's an umbrella."],
+    ["🕶️", "They are sunglasses."]
+  ]]
+];
+
+const ice = [
+  ["顏色 Colors", [
+    ["🔴", "Red"],
+    ["🟠", "Orange"],
+    ["🟡", "Yellow"],
+    ["🟢", "Green"],
+    ["🔵", "Blue"],
+    ["🟣", "Purple"]
+  ]],
+  ["數字 Numbers", [
+    ["1", "One"], ["2", "Two"],
+    ["3", "Three"], ["4", "Four"],
+    ["5", "Five"], ["6", "Six"],
+    ["7", "Seven"], ["8", "Eight"],
+    ["9", "Nine"], ["10", "Ten"]
+  ]],
+  ["字母 Letters", [
+    ["Aa", "A"], ["Bb", "B"],
+    ["Cc", "C"], ["Dd", "D"],
+    ["Ee", "E"], ["Ff", "F"]
+  ]],
+  ["單字 Vocabulary", [
+    ["🍎", "Apple"],
+    ["🍌", "Banana"],
+    ["🐱", "Cat"],
+    ["🐶", "Dog"],
+    ["🥚", "Egg"],
+    ["🐟", "Fish"]
+  ]],
+  ["句型 Sentences", [
+    ["💬", "What color is it?"],
+    ["🔴", "It's red."],
+    ["➕", "Two plus three equals five."],
+    ["💬", "What is it?"],
+    ["🍎", "It's an apple."],
+    ["🍌", "It's a banana."],
+    ["🐱", "It's a cat."],
+    ["🐶", "It's a dog."],
+    ["🥚", "It's an egg."],
+    ["🐟", "It's a fish."]
+  ]]
+];
+
+function speak(word) {
+  const status = document.getElementById("status");
+
+  if (!("speechSynthesis" in window)) {
+    status.textContent = "此瀏覽器不支援語音播放";
+    return;
+  }
+
+  speechSynthesis.cancel();
+
+  const speech = new SpeechSynthesisUtterance(word);
+  speech.lang = "en-US";
+  speech.rate = rate;
+
+  const voices = speechSynthesis.getVoices();
+  const voice = voices.find(v => v.lang === "en-US");
+
+  if (voice) speech.voice = voice;
+
+  speech.onstart = () => {
+    status.textContent = "🔊 " + word;
+  };
+
+  speech.onerror = () => {
+    status.textContent = "語音播放失敗，請嘗試其他瀏覽器";
+  };
+
+  speechSynthesis.speak(speech);
+}
+
+function setSpeed(value) {
+  rate = value;
+  document.querySelectorAll(".speed").forEach(btn => {
+    btn.classList.toggle("active", Number(btn.dataset.rate) === rate);
+  });
+}
+
+function showHome() {
+  document.getElementById("app").innerHTML = `
+    <header>
+      <h1>English Learning Bag</h1>
+      <p>一起快樂學美語 ♡</p>
+    </header>
+    <div class="home-grid">
+      <div class="bag weather">
+        <div class="cover">🐻🌈</div>
+        <h2>Weather Adventure</h2>
+        <p>天氣大冒險</p>
+        <a class="enter" href="#weather">Let's Go!</a>
+      </div>
+      <div class="bag ice">
+        <div class="cover">🍦🍨</div>
+        <h2>Ice Cream Party</h2>
+        <p>冰淇淋派對</p>
+        <a class="enter" href="#ice-cream">Let's Go!</a>
+      </div>
+    </div>
+  `;
+}
+
+function showBag(type) {
+  const isWeather = type === "weather";
+  const data = isWeather ? weather : ice;
+  const app = document.getElementById("app");
+
+  app.innerHTML = `
+    <a class="back" href="#">← 返回首頁</a>
+    <header>
+      <div style="font-size:56px;margin-top:20px">
+        ${isWeather ? "🐻" : "🍦"}
+      </div>
+      <h1>${isWeather ? "Weather Adventure" : "Ice Cream Party"}</h1>
+      <p>${isWeather ? "天氣大冒險" : "冰淇淋派對"}</p>
+      <p>點選圖案，聽聽英文怎麼說！</p>
+      <button class="speed" data-rate="0.85" onclick="setSpeed(0.85)">
+        🔊 一般語速
+      </button>
+      <button class="speed" data-rate="0.6" onclick="setSpeed(0.6)">
+        🐢 慢速播放
+      </button>
+    </header>
+    ${isWeather ? `
+      <h2>天氣音樂派對</h2>
+      <a class="song"
+        href="https://youtu.be/I8GeA3anPdo"
+        target="_blank" rel="noopener noreferrer">
+        🎵 How's the Weather Song
+      </a>
+    ` : ""}
+    <div id="words"></div>
+  `;
+
+  const root = document.getElementById("words");
+
+  data.forEach(([title, items]) => {
+    const heading = document.createElement("h2");
+    heading.textContent = title;
+    root.appendChild(heading);
+
+    const grid = document.createElement("div");
+    grid.className = "word-grid";
+
+    items.forEach(([emoji, word]) => {
+      const button = document.createElement("button");
+      button.className = "word";
+
+      const picture = document.createElement("span");
+      picture.className = "emoji";
+      picture.textContent = emoji;
+
+      const text = document.createElement("span");
+      text.textContent = word;
+
+      const speaker = document.createElement("span");
+      speaker.className = "speaker";
+      speaker.textContent = "🔊";
+
+      button.append(picture, text, speaker);
+      button.onclick = () => speak(word);
+      grid.appendChild(button);
+    });
+
+    root.appendChild(grid);
+  });
+
+  setSpeed(rate);
+}
+
+function route() {
+  if ("speechSynthesis" in window) speechSynthesis.cancel();
+  document.getElementById("status").textContent = "";
+
+  const page = location.hash.slice(1);
+
+  if (page === "weather" || page === "ice-cream") {
+    showBag(page);
+  } else {
+    showHome();
+  }
+
+  window.scrollTo(0, 0);
+}
+
+window.addEventListener("hashchange", route);
+route();
+</script>
+</body>
+</html>
