@@ -78,7 +78,6 @@
           "image": "",
           "audio": ""
         },
-        /<br>
         {
           "icon": "6",
           "word": "Six",
@@ -111,88 +110,7 @@
         }
       ]
     },
-    {
-      "title": "字母 Letters",
-      "items": [
-        {
-          "icon": "Aa",
-          "word": "A",
-          "image": "",
-          "audio": ""
-        },
-        {
-          "icon": "Bb",
-          "word": "B",
-          "image": "",
-          "audio": ""
-        },
-        {
-          "icon": "Cc",
-          "word": "C",
-          "image": "",
-          "audio": ""
-        },
-        {
-          "icon": "Dd",
-          "word": "D",
-          "image": "",
-          "audio": ""
-        },
-        {
-          "icon": "Ee",
-          "word": "E",
-          "image": "",
-          "audio": ""
-        },
-        {
-          "icon": "Ff",
-          "word": "F",
-          "image": "",
-          "audio": ""
-        }
-      ]
-    },
-    {
-      "title": "單字 Vocabulary",
-      "items": [
-        {
-          "icon": "🍎",
-          "word": "Apple",
-          "image": "",
-          "audio": ""
-        },
-        {
-          "icon": "🍌",
-          "word": "Banana",
-          "image": "",
-          "audio": ""
-        },
-        {
-          "icon": "🐱",
-          "word": "Cat",
-          "image": "",
-          "audio": ""
-        },
-        {
-          "icon": "🐶",
-          "word": "Dog",
-          "image": "",
-          "audio": ""
-        },
-        {
-          "icon": "🥚",
-          "word": "Egg",
-          "image": "",
-          "audio": ""
-        },
-        {
-          "icon": "🐟",
-          "word": "Fish",
-          "image": "",
-          "audio": ""
-        }
-      ]
-    },
+    
     {
       "title": "句型 Sentences",
       "items": [
@@ -211,48 +129,6 @@
         {
           "icon": "➕",
           "word": "Two plus three equals five.",
-          "image": "",
-          "audio": ""
-        },
-        {
-          "icon": "💬",
-          "word": "What is it?",
-          "image": "",
-          "audio": ""
-        },
-        {
-          "icon": "🍎",
-          "word": "It's an apple.",
-          "image": "",
-          "audio": ""
-        },
-        {
-          "icon": "🍌",
-          "word": "It's a banana.",
-          "image": "",
-          "audio": ""
-        },
-        {
-          "icon": "🐱",
-          "word": "It's a cat.",
-          "image": "",
-          "audio": ""
-        },
-        {
-          "icon": "🐶",
-          "word": "It's a dog.",
-          "image": "",
-          "audio": ""
-        },
-        {
-          "icon": "🥚",
-          "word": "It's an egg.",
-          "image": "",
-          "audio": ""
-        },
-        {
-          "icon": "🐟",
-          "word": "It's a fish.",
           "image": "",
           "audio": ""
         }
