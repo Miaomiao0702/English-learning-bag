@@ -1,0 +1,261 @@
+{
+  "title": "Ice Cream Party",
+  "subtitle": "冰淇淋派對",
+  "icon": "🍦🍨",
+  "coverImage": "",
+  "sections": [
+    {
+      "title": "顏色 Colors",
+      "items": [
+        {
+          "icon": "🔴",
+          "word": "Red",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "🟠",
+          "word": "Orange",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "🟡",
+          "word": "Yellow",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "🟢",
+          "word": "Green",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "🔵",
+          "word": "Blue",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "🟣",
+          "word": "Purple",
+          "image": "",
+          "audio": ""
+        }
+      ]
+    },
+    {
+      "title": "數字 Numbers",
+      "items": [
+        {
+          "icon": "1",
+          "word": "One",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "2",
+          "word": "Two",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "3",
+          "word": "Three",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "4",
+          "word": "Four",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "5",
+          "word": "Five",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "6",
+          "word": "Six",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "7",
+          "word": "Seven",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "8",
+          "word": "Eight",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "9",
+          "word": "Nine",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "10",
+          "word": "Ten",
+          "image": "",
+          "audio": ""
+        }
+      ]
+    },
+    {
+      "title": "字母 Letters",
+      "items": [
+        {
+          "icon": "Aa",
+          "word": "A",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "Bb",
+          "word": "B",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "Cc",
+          "word": "C",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "Dd",
+          "word": "D",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "Ee",
+          "word": "E",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "Ff",
+          "word": "F",
+          "image": "",
+          "audio": ""
+        }
+      ]
+    },
+    {
+      "title": "單字 Vocabulary",
+      "items": [
+        {
+          "icon": "🍎",
+          "word": "Apple",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "🍌",
+          "word": "Banana",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "🐱",
+          "word": "Cat",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "🐶",
+          "word": "Dog",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "🥚",
+          "word": "Egg",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "🐟",
+          "word": "Fish",
+          "image": "",
+          "audio": ""
+        }
+      ]
+    },
+    {
+      "title": "句型 Sentences",
+      "items": [
+        {
+          "icon": "💬",
+          "word": "What color is it?",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "🔴",
+          "word": "It's red.",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "➕",
+          "word": "Two plus three equals five.",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "💬",
+          "word": "What is it?",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "🍎",
+          "word": "It's an apple.",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "🍌",
+          "word": "It's a banana.",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "🐱",
+          "word": "It's a cat.",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "🐶",
+          "word": "It's a dog.",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "🥚",
+          "word": "It's an egg.",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "🐟",
+          "word": "It's a fish.",
+          "image": "",
+          "audio": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "title": "Weather Adventure",
+  "subtitle": "天氣大冒險",
+  "icon": "🐻🌈",
+  "coverImage": "",
+  "song": {
+    "title": "How's the Weather Song",
+    "url": "https://youtu.be/I8GeA3anPdo"
+  },
+  "sections": [
+    {
+      "title": "天氣 Weather",
+      "items": [
+        {
+          "icon": "☀️",
+          "word": "Sunny",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "🌧️",
+          "word": "Raining",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "🍃",
+          "word": "Windy",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "☁️",
+          "word": "Cloudy",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "❄️",
+          "word": "Snowing",
+          "image": "",
+          "audio": ""
+        }
+      ]
+    },
+    {
+      "title": "衣物與配件 Clothes & Accessories",
+      "items": [
+        {
+          "icon": "👒",
+          "word": "Straw hat",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "🕶️",
+          "word": "Sunglasses",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "☂️",
+          "word": "Umbrella",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "🧥",
+          "word": "Raincoat",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "🥾",
+          "word": "Rain boots",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "🧥",
+          "word": "Jacket",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "👖",
+          "word": "Pants",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "🧶",
+          "word": "Sweater",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "🧣",
+          "word": "Scarf",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "🧤",
+          "word": "Mittens",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "🧢",
+          "word": "Beanie",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "👟",
+          "word": "Sneakers",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "🩴",
+          "word": "Slippers",
+          "image": "",
+          "audio": ""
+        }
+      ]
+    },
+    {
+      "title": "句型 Sentences",
+      "items": [
+        {
+          "icon": "💬",
+          "word": "How's the weather?",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "☀️",
+          "word": "It's sunny.",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "🌧️",
+          "word": "It's raining.",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "🍃",
+          "word": "It's windy.",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "☁️",
+          "word": "It's cloudy.",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "❄️",
+          "word": "It's snowing.",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "☂️",
+          "word": "It's an umbrella.",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "🕶️",
+          "word": "They are sunglasses.",
+          "image": "",
+          "audio": ""
+        }
+      ]
+    }
+  ]
+}
