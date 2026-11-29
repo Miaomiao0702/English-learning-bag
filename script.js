@@ -228,10 +228,22 @@ function route() {
 
         picture(btn, item.icon, item.image, 'emoji');
 
-        el('span', item.word, '', btn);
-        el('span', '🔊', 'speaker', btn);
+        } else {
+  el('span', item.word, '', btn);
+}
 
-        btn.onclick = () => speak(item);
+// 冰淇淋口味：新增中文翻譯
+if (
+  key === 'ice-cream' &&
+  section.title.includes('Flavors') &&
+  item.chinese
+) {
+  el('span', item.chinese, 'flavor-chinese', btn);
+}
+
+el('span', '🔊', 'speaker', btn);
+
+btn.onclick = () => speak(item);
       }
     }
 
