@@ -174,13 +174,13 @@
         {
           "icon": "☂️",
           "word": "It's an umbrella.",
-          "image": "",
+          "image": "images/weather/umbrella.png",
           "audio": ""
         },
         {
           "icon": "🕶️",
           "word": "They are sunglasses.",
-          "image": "",
+          "image": "images/weather/sunglasses.png",
           "audio": ""
         }
       ]
