@@ -34,3 +34,15 @@
   height: auto;
   border-radius: 12px;
 }
+/* 學習袋內頁封面圖片放大 */
+header .cover img {
+  width: 400px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+/* 縮減內頁封面上下留白 */
+header .cover {
+  padding: 10px 0;
+}
