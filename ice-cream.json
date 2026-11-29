@@ -11,37 +11,43 @@
         {
           "icon": "🍓",
           "word": "Strawberry",
-          "image": "/images/ice cream/Flavor/strawberry.png",
+          "chinese": "草莓",
+          "image": "images/ice cream/Flavor/strawberry.png",
           "audio": ""
         },
         {
           "icon": "🍊",
           "word": "Orange",
-          "image": "/images/ice cream/Flavor/orange.png",
+          "chinese": "橘子",
+          "image": "images/ice cream/Flavor/orange.png",
           "audio": ""
         },
         {
           "icon": "🥭",
           "word": "Mango",
-          "image": "/images/ice cream/Flavor/mango.png",
+          "chinese": "芒果",
+          "image": "images/ice cream/Flavor/mango.png",
           "audio": ""
         },
         {
           "icon": "🍈",
           "word": "Melon",
-          "image": "/images/ice cream/Flavor/melon.png",
+          "chinese": "哈密瓜",
+          "image": "images/ice cream/Flavor/melon.png",
           "audio": ""
         },
         {
           "icon": "🫐",
           "word": "Blueberry",
-          "image": "/images/ice cream/Flavor/blueberry.png",
+          "chinese": "藍莓",
+          "image": "images/ice cream/Flavor/blueberry.png",
           "audio": ""
         },
         {
           "icon": "🟣",
           "word": "Taro",
-          "image": "/images/ice cream/Flavor/taro.png",
+          "chinese": "芋頭",
+          "image": "images/ice cream/Flavor/taro.png",
           "audio": ""
         }
       ]
