@@ -57,3 +57,24 @@ header .cover {
   line-height: 1.4;
   margin-top: 2px;
 }
+
+/* 冰淇淋口味：一排六個 */
+.word-grid.flavor-grid {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+
+/* 聽力小任務：一排三個 */
+.word-grid.listening-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+/* 手機版排版 */
+@media (max-width: 600px) {
+  .word-grid.flavor-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .word-grid.listening-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
