@@ -1,9 +1,120 @@
+
 {
   "title": "Ice Cream Party",
   "subtitle": "冰淇淋派對",
   "icon": "🍦🍨",
   "coverImage": "images/ice cream/冰淇淋派對插畫.png",
   "sections": [
+    {
+      "title": "冰淇淋口味 Flavors",
+      "items": [
+        {
+          "icon": "🍓",
+          "word": "Strawberry",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "🍊",
+          "word": "Orange",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "🥭",
+          "word": "Mango",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "🍈",
+          "word": "Melon",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "🫐",
+          "word": "Blueberry",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "🟣",
+          "word": "Taro",
+          "image": "",
+          "audio": ""
+        }
+      ]
+    },
+    {
+      "title": "聽力小任務 Listening Practice",
+      "type": "listening",
+      "items": [
+        {
+          "icon": "🎧",
+          "label": "Order 1",
+          "word": "Hello! I want one scoop of strawberry ice cream.",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "🎧",
+          "label": "Order 2",
+          "word": "I want two scoops of mango ice cream, please.",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "🎧",
+          "label": "Order 3",
+          "word": "Can I have three scoops of blueberry ice cream, please?",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "🎧",
+          "label": "Order 4",
+          "word": "Hello! I'd like two scoops of taro ice cream.",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "🎧",
+          "label": "Order 5",
+          "word": "I want three scoops of melon ice cream, please.",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "🎧",
+          "label": "Order 6",
+          "word": "Can I have four scoops of orange ice cream, please?",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "🎧",
+          "label": "Order 7",
+          "word": "I want two scoops of mango and one scoop of orange ice cream. Thank you!",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "🎧",
+          "label": "Order 8",
+          "word": "I'd like one scoop of taro and three scoops of melon ice cream, please.",
+          "image": "",
+          "audio": ""
+        },
+        {
+          "icon": "🎧",
+          "label": "Order 9",
+          "word": "Can I have two scoops of strawberry and three scoops of blueberry ice cream, please?",
+          "image": "",
+          "audio": ""
+        }
+      ]
+    },
     {
       "title": "顏色 Colors",
       "items": [
@@ -110,7 +221,6 @@
         }
       ]
     },
-    
     {
       "title": "句型 Sentences",
       "items": [
