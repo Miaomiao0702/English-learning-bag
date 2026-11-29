@@ -47,3 +47,13 @@ header .cover {
   padding: 10px 0 !important;
   height: auto !important;
 }
+
+/* 冰淇淋口味中文翻譯 */
+.flavor-grid .flavor-chinese {
+  display: block;
+  font-size: 13px;
+  font-weight: normal;
+  color: #888;
+  line-height: 1.4;
+  margin-top: 2px;
+}
