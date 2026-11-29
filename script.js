@@ -228,7 +228,7 @@ function route() {
 
         picture(btn, item.icon, item.image, 'emoji');
 
-        } else {
+        
   el('span', item.word, '', btn);
 }
 
