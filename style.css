@@ -5,3 +5,10 @@
 .word-grid.sentence-grid {
   grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
 }
+.grammar-chart {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 24px auto;
+  border-radius: 18px;
+}
