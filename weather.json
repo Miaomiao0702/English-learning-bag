@@ -120,7 +120,7 @@
         },
          {
           "icon": "🦺",
-          "word": "vest",
+          "word": "Vest",
           "image": "images/weather/vest.png",
           "audio": ""
         },
@@ -132,7 +132,7 @@
         },
         {
           "icon": "👔",
-          "word": "long-sleeve T-shirt",
+          "word": "Long-Sleeve T-shirt",
           "image": "images/weather/long-sleeve T-shirt.png",
           "audio": ""
         }
