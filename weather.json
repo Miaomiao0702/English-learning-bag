@@ -125,6 +125,12 @@
           "audio": ""
         },
         {
+          "icon": "🦺",
+          "word": "T-shirt",
+          "image": "images/weather/T-shirt.png",
+          "audio": ""
+        },
+        {
           "icon": "👔",
           "word": "long-sleeve T-shirt",
           "image": "images/weather/long-sleeve T-shirt.png",
