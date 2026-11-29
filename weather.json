@@ -49,19 +49,19 @@
         {
           "icon": "👒",
           "word": "Straw hat",
-          "image": "",
+          "image": "images/weather/straw hat.png",
           "audio": ""
         },
         {
           "icon": "🕶️",
           "word": "Sunglasses",
-          "image": "",
+          "image": "images/weather/sunglasses.png",
           "audio": ""
         },
         {
           "icon": "☂️",
           "word": "Umbrella",
-          "image": "",
+          "image": "images/weather/umbrella.png",
           "audio": ""
         },
         {
@@ -73,55 +73,61 @@
         {
           "icon": "🥾",
           "word": "Rain boots",
-          "image": "images/weather/rubber-boots.png",
+          "image": "images/weather/rain boots.png",
           "audio": ""
         },
         {
           "icon": "🧥",
           "word": "Jacket",
-          "image": "",
+          "image": "images/weather/jacket.png",
           "audio": ""
         },
         {
           "icon": "👖",
           "word": "Pants",
-          "image": "",
+          "image": "images/weather/pants.png",
           "audio": ""
         },
         {
           "icon": "🧶",
           "word": "Sweater",
-          "image": "",
+          "image": "images/weather/sweater.png",
           "audio": ""
         },
         {
           "icon": "🧣",
           "word": "Scarf",
-          "image": "",
+          "image": "images/weather/scarf.png",
           "audio": ""
         },
         {
           "icon": "🧤",
           "word": "Mittens",
-          "image": "",
+          "image": "images/weather/mittens.png",
           "audio": ""
         },
         {
           "icon": "🧢",
           "word": "Beanie",
-          "image": "",
+          "image": "images/weather/beanie.png",
           "audio": ""
         },
         {
           "icon": "👟",
           "word": "Sneakers",
-          "image": "",
+          "image": "images/weather/sneakers.png",
+          "audio": ""
+        },
+         {
+          "icon": "🦺",
+          "word": "vest",
+          "image": "images/weather/vest.png",
           "audio": ""
         },
         {
-          "icon": "🩴",
-          "word": "Slippers",
-          "image": "",
+          "icon": "👔",
+          "word": "long-sleeve T-shirt",
+          "image": "images/weather/long-sleeve T-shirt.png",
           "audio": ""
         }
       ]
