@@ -1,3 +1,4 @@
+
 const app = document.getElementById('app');
 const status = document.getElementById('status');
 
@@ -28,9 +29,11 @@ function stop() {
 }
 
 // 播放英文語音
-function speak(item) {
+function speak(item, isListening = false) {
   stop();
-  status.textContent = '🔊 ' + item.word;
+
+  status.textContent = '🔊 ' +
+    (isListening ? (item.label || 'Listening') : item.word);
 
   if (item.audio) {
     audio = new Audio(item.audio);
@@ -118,6 +121,15 @@ function gridClass(key, title) {
 
   // 冰淇淋學習袋
   if (key === 'ice-cream') {
+
+    if (title.includes('Flavors')) {
+      return 'word-grid flavor-grid';
+    }
+
+    if (title.includes('Listening Practice')) {
+      return 'word-grid listening-grid';
+    }
+
     if (title.includes('Numbers')) {
       return 'word-grid number-grid';
     }
@@ -211,10 +223,39 @@ function route() {
       a.rel = 'noopener noreferrer';
     }
 
-    // 單字與句型
+    // 單字、聽力與句型
     for (const section of b.sections) {
 
       el('h2', section.title);
+
+      const isFlavor =
+        key === 'ice-cream' &&
+        section.title.includes('Flavors');
+
+      const isListening =
+        key === 'ice-cream' &&
+        (
+          section.type === 'listening' ||
+          section.title.includes('Listening Practice')
+        );
+
+      // 冰淇淋口味說明
+      if (isFlavor) {
+        el(
+          'p',
+          '點一點，聽聽不同冰淇淋口味的英文吧！',
+          'flavor-description'
+        );
+      }
+
+      // 聽力任務說明
+      if (isListening) {
+        el(
+          'p',
+          '叮咚！客人來囉！聽聽客人的訂單，幫忙製作冰淇淋吧！',
+          'listening-description'
+        );
+      }
 
       const grid = el(
         'div',
@@ -228,22 +269,27 @@ function route() {
 
         picture(btn, item.icon, item.image, 'emoji');
 
-        
-  el('span', item.word, '', btn);
-}
+        // 聽力只顯示題號，其他區塊顯示英文
+        if (isListening) {
+          el('span', item.label || 'Listening', '', btn);
+        } else {
+          el('span', item.word, '', btn);
+        }
 
-// 冰淇淋口味：新增中文翻譯
-if (
-  key === 'ice-cream' &&
-  section.title.includes('Flavors') &&
-  item.chinese
-) {
-  el('span', item.chinese, 'flavor-chinese', btn);
-}
+        // 冰淇淋口味：英文下方顯示中文
+        if (isFlavor && item.chinese) {
+          el(
+            'span',
+            item.chinese,
+            'flavor-chinese',
+            btn
+          );
+        }
 
-el('span', '🔊', 'speaker', btn);
+        // 播放圖示
+        el('span', '🔊', 'speaker', btn);
 
-btn.onclick = () => speak(item);
+        btn.onclick = () => speak(item, isListening);
       }
     }
 
