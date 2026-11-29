@@ -104,7 +104,7 @@
           "icon": "🧤",
           "word": "Mittens",
           "image": "images/weather/mittens.png",
-          "audio": ""
+          "audio": "audio/weather/mittens.m4a"
         },
         {
           "icon": "🧢",
