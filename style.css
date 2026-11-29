@@ -12,3 +12,6 @@
   margin: 24px auto;
   border-radius: 18px;
 }
+.word-grid.ice-sentence-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+}
